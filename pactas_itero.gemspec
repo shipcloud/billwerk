@@ -39,7 +39,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency "rspec", "~> 3.11.0"
   spec.add_development_dependency("standard", "~> 1.25.1")
   spec.add_development_dependency("simplecov", "~> 0.16.1")
-  spec.add_development_dependency("webmock", "~> 3.3")
+  spec.add_development_dependency("webmock", "~> 4.0")
   spec.metadata["rubygems_mfa_required"] = "true"
 end
 # rubocop:enable Metrics/BlockLength
